@@ -15,11 +15,11 @@ Step3
 - Create a class that you want and create function.
 like blow
 
-public class Test {
-    public static void HelloWorld() {
-        Log.d("Test","Hello World");
+    public class Test {
+        public static void HelloWorld() {
+            Log.d("Test","Hello World");
+        }
     }
-}
 
 Step4
 - include module Dependency ( in Project Structure - Dependencies)
